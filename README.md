@@ -1,3 +1,5 @@
+![SwiftLoan Officer Portal logo](swiftloan-logo.png)
+
 # SwiftLoans Officer Portal
 
 A mobile-first loan officer interface for exploring the dashboard, application queue and portfolio insights. Sample data is illustrative; this is a UI prototype, not a live lending service.
