@@ -2,17 +2,15 @@
 
 # SwiftLoan — Loan Review Workflow
 
-A responsive full-stack portfolio project demonstrating a loan officer dashboard, application review workflow, data visualization and a serverless API using fictional cases.
+A responsive full-stack portfolio project demonstrating a loan officer dashboard, application review workflow, data visualization and a serverless API using fictional cases and Indian rupee (INR) formatting.
 
 **Live demo:** [Open SwiftLoan](https://loan-approval-app-mu.vercel.app/)
 
 ## Screenshots
 
-### Desktop
-![SwiftLoan desktop dashboard](screenshots/dashboard-desktop.png)
-
-### Mobile
-<img src="screenshots/dashboard-mobile.png" alt="SwiftLoan mobile dashboard" width="390" />
+| Desktop interface | Mobile interface |
+| :---: | :---: |
+| <a href="screenshots/dashboard-desktop.png"><img src="screenshots/dashboard-desktop.png" alt="SwiftLoan desktop dashboard" width="625" /></a> | <a href="screenshots/dashboard-mobile.png"><img src="screenshots/dashboard-mobile.png" alt="SwiftLoan mobile dashboard" width="180" /></a> |
 
 ## Architecture and concept
 
